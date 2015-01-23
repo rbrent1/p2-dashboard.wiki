@@ -5,14 +5,14 @@
 * LOTS of clicking
 
 ### What do you want made easier to find
-* Registration
-* Account Info
+* Registration (eaglenet)
+* Account Info (eaglenet)
 * Canvas
 * Email
-* Calender
 
 ### Additions
 * Better design & layout
+* Time & weather to prepare for the school day
 
 ### Colors
 * Teal, light blue
